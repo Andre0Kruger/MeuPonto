@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --mp-bg: #f8fafc;
+  --mp-surface: #ffffff;
+  --mp-surface-muted: #f1f5f9;
+  --mp-border: #e2e8f0;
+  --mp-text: #0f172a;
+  --mp-text-muted: #475569;
+  --mp-primary: #0f766e;
+  --mp-primary-hover: #115e59;
+  --mp-primary-soft: #ccfbf1;
+  --mp-primary-text: #134e4a;
+  --mp-danger: #dc2626;
+  --mp-danger-soft: #fef2f2;
+  --mp-warning-bg: #fef3c7;
+  --mp-warning-text: #92400e;
+  --mp-warning-border: #fcd34d;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--mp-bg);
+    color: var(--mp-text);
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  #root {
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background-color: var(--mp-bg);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    touch-action: manipulation;
+  }
+}
